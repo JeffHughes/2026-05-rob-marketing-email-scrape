@@ -1,0 +1,26 @@
+[
+  {
+    "name": "cf_clearance",
+    "value": "LRdkR9xb3J5vmsXPBu29KZvz_1NK6MpWh_lh2g3RSi0-1779139078-1.2.1.1-gdN0AYx2zB.FGdO1sJrx7daKJ7E9vWSsPrjvZtAmJCvdTNoei4oB6BGyRbOq4dzswJAkzME9E5reAWDCsnoFqjkKo8XyC5KwYF8Z5FoJ2WhIWQr2BiucowClEmuXoSJ8xVnDkid8ELsa4a87UNr6tzQrmKi6KvEIMryXydxoJU_pd9cMUOrinrfzRVTSk5Ye475HicOsFFjB08pDxzjO4KEgMSG57ZI_7W.yFDBOZ19MtcGbG8WfBQzp5NSExYEH72MVmmgni.wKmmbDoohJHfUSLqRFkMK4d9oUW.sNSdLyZB0RaakXF2JCXRiHn7YcHbAR2HvTjBDQqVLr5wYZ1w",
+    "domain": ".hothawk.ai",
+    "path": "/"
+  },
+  {
+    "name": "__stripe_mid",
+    "value": "c088f284-8d2f-4210-98f9-f64717e3fd1939b759",
+    "domain": ".app.hothawk.ai",
+    "path": "/"
+  },
+  {
+    "name": "__stripe_sid",
+    "value": "858e5a7a-87ef-4df6-a03c-bbed2a98a9751b64bc",
+    "domain": ".app.hothawk.ai",
+    "path": "/"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.1094755755.1779139078.363022826.1779139296.1779139296",
+    "domain": ".hothawk.ai",
+    "path": "/"
+  }
+]

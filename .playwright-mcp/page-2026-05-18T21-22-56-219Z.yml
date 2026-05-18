@@ -1,0 +1,418 @@
+- generic [ref=e1]:
+  - generic [ref=e13]:
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - link "HotHawk home page" [ref=e18] [cursor=pointer]:
+          - /url: /
+          - img [ref=e19]
+        - generic [ref=e21]:
+          - navigation [ref=e22]:
+            - list [ref=e23]:
+              - listitem [ref=e24]:
+                - link "Agency Eye" [ref=e26] [cursor=pointer]:
+                  - /url: /workspaces-report
+                  - img [ref=e27]
+              - listitem [ref=e30]:
+                - link "Inbox" [ref=e32] [cursor=pointer]:
+                  - /url: /mail/inbox
+                  - img [ref=e33]
+              - listitem [ref=e36]:
+                - link "Opportunities" [ref=e38] [cursor=pointer]:
+                  - /url: /opportunities
+                  - img [ref=e39]
+              - listitem [ref=e42]:
+                - link "Mailboxes" [ref=e44] [cursor=pointer]:
+                  - /url: /mailboxes
+                  - img [ref=e45]
+              - listitem [ref=e47]:
+                - generic [ref=e48]:
+                  - link "Report" [active] [ref=e49] [cursor=pointer]:
+                    - /url: /workspace-report
+                    - img [ref=e50]
+                  - generic [ref=e711]: Report
+              - listitem [ref=e56]:
+                - link "Integrations" [ref=e58] [cursor=pointer]:
+                  - /url: /integrations
+                  - img [ref=e59]
+          - list [ref=e63]:
+            - listitem [ref=e64]:
+              - link "ClientBox page" [ref=e66] [cursor=pointer]:
+                - /url: /client-box
+                - img [ref=e67]
+        - link "Settings" [ref=e71] [cursor=pointer]:
+          - /url: /settings/user-email
+          - img [ref=e72]
+      - generic [ref=e76]:
+        - generic:
+          - link "Search page" [ref=e78] [cursor=pointer]:
+            - /url: /search-mails
+            - img [ref=e79]
+          - button "Compose" [ref=e82] [cursor=pointer]:
+            - img [ref=e83]
+        - generic:
+          - generic: Email Inbox
+          - list:
+            - listitem:
+              - link "Team Inbox 6" [ref=e90] [cursor=pointer]:
+                - /url: /mail/inbox
+                - text: Team Inbox
+                - generic [ref=e91]: "6"
+            - listitem:
+              - link "Done" [ref=e93] [cursor=pointer]:
+                - /url: /mail/done
+            - listitem:
+              - link "Drafts" [ref=e95] [cursor=pointer]:
+                - /url: /mail/draft
+            - listitem:
+              - link "Sent" [ref=e97] [cursor=pointer]:
+                - /url: /mail/sent
+            - listitem:
+              - link "Trash" [ref=e99] [cursor=pointer]:
+                - /url: /mail/trash
+          - generic: FOLDERS
+          - list:
+            - listitem:
+              - link "Reminders" [ref=e104] [cursor=pointer]:
+                - /url: /mail/reminders
+            - listitem:
+              - link "Subsequences" [ref=e106] [cursor=pointer]:
+                - /url: /mail/subsequences
+            - listitem:
+              - link "Warmups" [ref=e108] [cursor=pointer]:
+                - /url: /mail/warmups
+            - listitem:
+              - link "Bounces" [ref=e110] [cursor=pointer]:
+                - /url: /mail/soft-bounces
+              - generic:
+                - list:
+                  - listitem [ref=e111]:
+                    - link "Soft" [ref=e112] [cursor=pointer]:
+                      - /url: /mail/soft-bounces
+                      - img [ref=e113]
+                      - text: Soft
+                  - listitem [ref=e115]:
+                    - link "Hard" [ref=e116] [cursor=pointer]:
+                      - /url: /mail/hard-bounces
+                      - img [ref=e117]
+                      - text: Hard
+      - generic:
+        - generic [ref=e119]:
+          - generic:
+            - generic: User settings
+            - list:
+              - listitem:
+                - link "My Profile" [ref=e120] [cursor=pointer]:
+                  - /url: /settings/profile-picture
+              - listitem:
+                - link "Manage Email Address" [ref=e121] [cursor=pointer]:
+                  - /url: /settings/user-email
+              - listitem:
+                - link "Change Password" [ref=e122] [cursor=pointer]:
+                  - /url: /settings/user-password
+          - generic:
+            - generic: Account Settings
+            - list:
+              - listitem:
+                - link "Team Members" [ref=e123] [cursor=pointer]:
+                  - /url: /settings/team-members
+              - listitem:
+                - link "API Keys" [ref=e124] [cursor=pointer]:
+                  - /url: /settings/api-keys
+          - generic:
+            - generic: Workspace settings
+            - list:
+              - listitem:
+                - link "Email Assignment" [ref=e125] [cursor=pointer]:
+                  - /url: /settings/email-assignment
+              - listitem:
+                - link "Auto BCC" [ref=e126] [cursor=pointer]:
+                  - /url: /settings/auto-bcc
+              - listitem:
+                - link "Compose Mailbox" [ref=e127] [cursor=pointer]:
+                  - /url: /settings/compose-mailbox
+              - listitem:
+                - link "Email Templates" [ref=e128] [cursor=pointer]:
+                  - /url: /settings/message-templates
+              - listitem:
+                - link "Subsequences" [ref=e129] [cursor=pointer]:
+                  - /url: /settings/subsequences
+              - listitem:
+                - link "Labels" [ref=e130] [cursor=pointer]:
+                  - /url: /settings/labels
+              - listitem:
+                - link "Blocklist" [ref=e131] [cursor=pointer]:
+                  - /url: /settings/blocklist
+              - listitem:
+                - link "Workspace ID" [ref=e132] [cursor=pointer]:
+                  - /url: /settings/workspace-id
+              - listitem:
+                - link "Email Notifications" [ref=e133] [cursor=pointer]:
+                  - /url: /settings/notifications
+        - button [ref=e135] [cursor=pointer]:
+          - img [ref=e136]
+    - generic [ref=e139]:
+      - generic [ref=e140]:
+        - link "HotHawk home page" [ref=e141] [cursor=pointer]:
+          - /url: /
+          - img [ref=e142]
+        - button [ref=e145] [cursor=pointer]:
+          - img [ref=e146]
+      - generic [ref=e149]:
+        - generic [ref=e150]:
+          - generic [ref=e151]: User settings
+          - list [ref=e152]:
+            - listitem [ref=e153]:
+              - link "My Profile" [ref=e154] [cursor=pointer]:
+                - /url: /settings/profile-picture
+            - listitem [ref=e155]:
+              - link "Manage Email Address" [ref=e156] [cursor=pointer]:
+                - /url: /settings/user-email
+            - listitem [ref=e157]:
+              - link "Change Password" [ref=e158] [cursor=pointer]:
+                - /url: /settings/user-password
+        - generic [ref=e160]:
+          - generic [ref=e161]: Account Settings
+          - list [ref=e162]:
+            - listitem [ref=e163]:
+              - link "Team Members" [ref=e164] [cursor=pointer]:
+                - /url: /settings/team-members
+            - listitem [ref=e165]:
+              - link "API Keys" [ref=e166] [cursor=pointer]:
+                - /url: /settings/api-keys
+        - generic [ref=e168]:
+          - generic [ref=e169]: Workspace settings
+          - list [ref=e170]:
+            - listitem [ref=e171]:
+              - link "Email Assignment" [ref=e172] [cursor=pointer]:
+                - /url: /settings/email-assignment
+            - listitem [ref=e173]:
+              - link "Auto BCC" [ref=e174] [cursor=pointer]:
+                - /url: /settings/auto-bcc
+            - listitem [ref=e175]:
+              - link "Compose Mailbox" [ref=e176] [cursor=pointer]:
+                - /url: /settings/compose-mailbox
+            - listitem [ref=e177]:
+              - link "Email Templates" [ref=e178] [cursor=pointer]:
+                - /url: /settings/message-templates
+            - listitem [ref=e179]:
+              - link "Subsequences" [ref=e180] [cursor=pointer]:
+                - /url: /settings/subsequences
+            - listitem [ref=e181]:
+              - link "Labels" [ref=e182] [cursor=pointer]:
+                - /url: /settings/labels
+            - listitem [ref=e183]:
+              - link "Blocklist" [ref=e184] [cursor=pointer]:
+                - /url: /settings/blocklist
+            - listitem [ref=e185]:
+              - link "Workspace ID" [ref=e186] [cursor=pointer]:
+                - /url: /settings/workspace-id
+            - listitem [ref=e187]:
+              - link "Email Notifications" [ref=e188] [cursor=pointer]:
+                - /url: /settings/notifications
+        - generic [ref=e190]:
+          - generic [ref=e191]: Analytics
+          - list [ref=e192]:
+            - listitem [ref=e193]:
+              - link "Report" [ref=e194] [cursor=pointer]:
+                - /url: /workspace-report
+            - listitem [ref=e195]:
+              - link "Agency Eye" [ref=e196] [cursor=pointer]:
+                - /url: /workspaces-report
+        - generic [ref=e198]:
+          - generic [ref=e199]: Product
+          - list [ref=e200]:
+            - listitem [ref=e201]:
+              - link "ClientBox" [ref=e202] [cursor=pointer]:
+                - /url: /client-box
+            - listitem [ref=e203]:
+              - link "Integrations" [ref=e204] [cursor=pointer]:
+                - /url: /integrations
+            - listitem [ref=e205]:
+              - link "Join Slack Community" [ref=e206] [cursor=pointer]:
+                - /url: https://join.slack.com/t/hothawkcommunity/shared_invite/zt-2dtgz5cav-z8odmlG6Ptjzd8g2aNq73w
+      - button "Logout" [ref=e209] [cursor=pointer]:
+        - text: Logout
+        - img [ref=e210]
+    - generic [ref=e212]:
+      - banner [ref=e213]:
+        - button "Advanced Recruiting" [ref=e216] [cursor=pointer]:
+          - generic [ref=e217]: Advanced Recruiting
+          - img [ref=e218]
+      - main [ref=e712]:
+        - generic [ref=e713]:
+          - heading "Report" [level=1] [ref=e714]
+          - generic [ref=e715]:
+            - button "Today" [ref=e716] [cursor=pointer]
+            - button "This Week" [ref=e717] [cursor=pointer]
+            - button "This Month" [ref=e718] [cursor=pointer]
+            - button "This Quarter" [ref=e719] [cursor=pointer]
+            - button "Custom" [ref=e721] [cursor=pointer]
+        - generic [ref=e722]:
+          - generic [ref=e723]:
+            - paragraph [ref=e724]: Overview
+            - generic [ref=e725]:
+              - generic [ref=e726]:
+                - img [ref=e728]
+                - generic [ref=e730]: "394"
+                - generic [ref=e731]: Unique contacts reached
+              - generic [ref=e732]:
+                - img [ref=e734]
+                - generic [ref=e736]: "169"
+                - generic [ref=e737]: Human Replies
+              - generic [ref=e738]:
+                - img [ref=e740]
+                - generic [ref=e742]: "-"
+                - generic [ref=e743]: Positive Replies
+              - generic [ref=e744]:
+                - img [ref=e746]
+                - generic [ref=e748]: 0.00%
+                - generic [ref=e749]: Positive Reply rate
+          - generic [ref=e750]:
+            - paragraph [ref=e751]: Performance
+            - generic [ref=e752]:
+              - generic [ref=e753]:
+                - button "1,993 Total Sends" [ref=e754] [cursor=pointer]:
+                  - img [ref=e756]
+                  - generic [ref=e759]:
+                    - generic [ref=e760]: 1,993
+                    - generic [ref=e761]: Total Sends
+                  - img [ref=e763]
+                - button "169 Human Responses" [ref=e765] [cursor=pointer]:
+                  - img [ref=e767]
+                  - generic [ref=e769]:
+                    - generic [ref=e770]: "169"
+                    - generic [ref=e771]: Human Responses
+                  - img [ref=e773]
+                - button "0 Positive Replies" [ref=e775] [cursor=pointer]:
+                  - img [ref=e777]
+                  - generic [ref=e779]:
+                    - generic [ref=e780]: "0"
+                    - generic [ref=e781]: Positive Replies
+                  - img [ref=e783]
+                - button "130 Bounces" [ref=e785] [cursor=pointer]:
+                  - img [ref=e787]
+                  - generic [ref=e790]:
+                    - generic [ref=e791]: "130"
+                    - generic [ref=e792]: Bounces
+                  - img [ref=e794]
+              - application [ref=e800]:
+                - generic [ref=e802]:
+                  - generic [ref=e804]: 00:00
+                  - generic [ref=e806]: 01:00
+                  - generic [ref=e808]: 02:00
+                  - generic [ref=e810]: 03:00
+                  - generic [ref=e812]: 04:00
+                  - generic [ref=e814]: 05:00
+                  - generic [ref=e816]: 06:00
+                  - generic [ref=e818]: 07:00
+                  - generic [ref=e820]: 08:00
+                  - generic [ref=e822]: 09:00
+                  - generic [ref=e824]: 10:00
+                  - generic [ref=e826]: 11:00
+                  - generic [ref=e828]: 12:00
+                  - generic [ref=e830]: 13:00
+                  - generic [ref=e832]: 14:00
+                  - generic [ref=e834]: 15:00
+                  - generic [ref=e836]: 16:00
+          - generic [ref=e843]:
+            - paragraph [ref=e844]: Activity
+            - generic [ref=e845]:
+              - generic [ref=e846]:
+                - generic [ref=e847]:
+                  - img [ref=e849]
+                  - generic [ref=e852]: 1,993
+                  - generic [ref=e853]: Total Sends
+                - generic [ref=e855]:
+                  - generic [ref=e857]:
+                    - generic [ref=e858]: "394"
+                    - generic [ref=e859]: Initial emails
+                  - generic [ref=e861]:
+                    - generic [ref=e862]: 1,597
+                    - generic [ref=e863]: Automated follow-ups
+                  - generic [ref=e865]:
+                    - generic [ref=e866]: "2"
+                    - generic [ref=e867]: Manual follow-ups
+              - generic [ref=e868]:
+                - generic [ref=e869]:
+                  - img [ref=e871]
+                  - generic [ref=e874]: Avg Speed to Lead
+                - generic [ref=e878]: "-"
+              - generic [ref=e879]:
+                - generic [ref=e880]:
+                  - img [ref=e882]
+                  - generic [ref=e884]: "175"
+                  - generic [ref=e885]: Total Replies
+                - generic [ref=e887]:
+                  - generic [ref=e889]:
+                    - generic [ref=e890]: "174"
+                    - generic [ref=e891]: Human Reply rate
+                  - generic [ref=e893]:
+                    - generic [ref=e894]: "1"
+                    - generic [ref=e895]: Automated Replies
+          - generic [ref=e896]:
+            - paragraph [ref=e897]: Health & Deliverability
+            - generic [ref=e898]:
+              - generic [ref=e899]:
+                - generic [ref=e900]:
+                  - generic [ref=e901]:
+                    - img [ref=e903]
+                    - generic [ref=e906]: "130"
+                    - generic [ref=e907]: Total Bounces
+                  - generic [ref=e909]:
+                    - generic [ref=e911]:
+                      - generic [ref=e912]: "2"
+                      - generic [ref=e913]: Soft bounces
+                    - generic [ref=e915]:
+                      - generic [ref=e916]: "128"
+                      - generic [ref=e917]: Hard bounces
+                - generic [ref=e918]:
+                  - img [ref=e920]
+                  - generic [ref=e922]:
+                    - generic [ref=e923]: 6.5%
+                    - generic [ref=e924]: Bounce rate
+              - generic [ref=e925]:
+                - generic [ref=e926]:
+                  - img [ref=e928]
+                  - generic [ref=e931]: Warmup Stats
+                - generic [ref=e933]:
+                  - generic [ref=e935]:
+                    - generic [ref=e936]: 1,223
+                    - generic [ref=e937]: Warmup emails sent
+                  - generic [ref=e939]:
+                    - generic [ref=e940]: 8,212
+                    - generic [ref=e941]: Warmup emails received
+                  - generic [ref=e943]:
+                    - generic [ref=e944]: 671.5%
+                    - generic [ref=e945]: Warmup reply rate (%)
+          - generic [ref=e946]:
+            - paragraph [ref=e947]: Deals & Pipeline
+            - generic [ref=e948]:
+              - generic [ref=e949]:
+                - generic [ref=e950]:
+                  - img [ref=e952]
+                  - generic [ref=e954]: "-"
+                  - generic [ref=e955]: Deals Created
+                - generic [ref=e957]:
+                  - generic [ref=e959]:
+                    - generic [ref=e960]: "-"
+                    - generic [ref=e961]: Deals won
+                  - generic [ref=e963]:
+                    - generic [ref=e964]: "-"
+                    - generic [ref=e965]: Deals lost
+              - generic [ref=e966]:
+                - generic [ref=e967]:
+                  - img [ref=e969]
+                  - generic [ref=e971]: Won Value
+                - generic [ref=e976]: $0
+              - generic [ref=e977]:
+                - generic [ref=e978]:
+                  - img [ref=e980]
+                  - generic [ref=e982]: Lost Value
+                - generic [ref=e987]: $0
+  - iframe [ref=e8]:
+    
+  - button "Open Intercom Messenger" [ref=e9] [cursor=pointer]:
+    - img [ref=e11]
+    - generic:
+      - img
+  - generic [ref=e988]: 15:00

@@ -1,0 +1,102 @@
+============================================================
+HotHawk Sent Email Extractor (requests)
+============================================================
+Workspace ID: 0e57d4e1-412b-4c4d-8796-042fb43affbe
+Expected emails: ~73,872
+============================================================
+Loaded 4 cookies
+Fetching first page to determine total...
+Page 1: 100 emails collected
+Estimated 740 pages to fetch...
+Page 10: 1000 emails collected
+Page 20: 2000 emails collected
+Page 30: 3000 emails collected
+Page 40: 4000 emails collected
+Page 50: 5000 emails collected
+Page 60: 6000 emails collected
+Page 70: 7000 emails collected
+Page 80: 8000 emails collected
+Page 90: 9000 emails collected
+Page 100: 10000 emails collected
+Page 110: 11000 emails collected
+Page 120: 12000 emails collected
+Page 130: 13000 emails collected
+Page 140: 14000 emails collected
+Page 150: 15000 emails collected
+Page 160: 16000 emails collected
+Page 170: 17000 emails collected
+Page 180: 18000 emails collected
+Page 190: 19000 emails collected
+Page 200: 20000 emails collected
+Page 210: 21000 emails collected
+Page 220: 22000 emails collected
+Page 230: 23000 emails collected
+Page 240: 24000 emails collected
+Page 250: 25000 emails collected
+Page 260: 26000 emails collected
+Page 270: 27000 emails collected
+Page 280: 28000 emails collected
+Page 290: 29000 emails collected
+Page 300: 30000 emails collected
+Page 310: 31000 emails collected
+Page 320: 32000 emails collected
+Page 330: 33000 emails collected
+Page 340: 34000 emails collected
+Page 350: 35000 emails collected
+Page 360: 36000 emails collected
+Page 370: 37000 emails collected
+Page 380: 38000 emails collected
+Page 390: 39000 emails collected
+Page 400: 40000 emails collected
+Page 410: 41000 emails collected
+Page 420: 42000 emails collected
+Page 430: 43000 emails collected
+Page 440: 44000 emails collected
+Page 450: 45000 emails collected
+Page 460: 46000 emails collected
+Page 470: 47000 emails collected
+Page 480: 48000 emails collected
+Page 490: 49000 emails collected
+Page 500: 50000 emails collected
+Page 510: 51000 emails collected
+Page 520: 52000 emails collected
+Page 530: 53000 emails collected
+Page 540: 54000 emails collected
+Page 550: 55000 emails collected
+Page 560: 56000 emails collected
+Page 570: 57000 emails collected
+Page 580: 58000 emails collected
+Page 590: 59000 emails collected
+Page 600: 60000 emails collected
+Page 610: 61000 emails collected
+Page 620: 62000 emails collected
+Page 630: 63000 emails collected
+Page 640: 64000 emails collected
+Page 650: 65000 emails collected
+Page 660: 66000 emails collected
+Page 670: 67000 emails collected
+Page 680: 68000 emails collected
+Page 690: 69000 emails collected
+Page 700: 70000 emails collected
+Page 710: 71000 emails collected
+Page 720: 72000 emails collected
+Page 730: 73000 emails collected
+Page 740: No more data, stopping.
+
+Extraction complete: 73871 emails
+Saved 73871 emails to D:\.ai\rob-email-scrape\2026-05-rob-marketing-email-scrape\hothawk_sent_emails_20260518_164249.csv
+Saved 73871 emails to D:\.ai\rob-email-scrape\2026-05-rob-marketing-email-scrape\hothawk_sent_emails_20260518_164252.json
+
+============================================================
+Export Summary:
+  CSV: D:\.ai\rob-email-scrape\2026-05-rob-marketing-email-scrape\hothawk_sent_emails_20260518_164249.csv
+  JSON: D:\.ai\rob-email-scrape\2026-05-rob-marketing-email-scrape\hothawk_sent_emails_20260518_164252.json
+  Total emails: 73871
+============================================================
+
+Sample records:
+  - Brandi Thomas <brandi@akbarthomas.com>: Re: Akbar Thomas x Advanced Recruiting...
+  - John Gallagher <jgallagher@radiancetech.com>: Re: Radiance <> Rob...
+  - Tim Sloane <tim.sloane@mtsi-va.com>: Re: Modern Technology x Advanced Recruit...
+  - Mark Lobb <mlobb@lp-attorneys.com>: Re: Lobb & Plewe x Advanced Recruiting...
+  - Ian Ronderos <ironderos@waltonlantaff.com>: Re: Walton Lantaff Schroeder & Carson <>...
